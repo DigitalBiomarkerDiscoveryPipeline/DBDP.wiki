@@ -1,1 +1,1 @@
-Welcome to the DBDP wiki!
+The Digital Biomarker Discovery Pipeline (DBDP) is a software resource for the digital biomarker community. Wearable sensor data is messy and requires large amounts of domain knowledge and computational skills. The DBDP is trying to make discovering digital biomarkers more accessible by providing open source code for the entire digital biomarker discovery process.
