@@ -4,6 +4,7 @@ The Digital Biomarker Discovery process can be challenging. We have compiled som
 ## Good Introductions to Digital Biomarkers
 * [Paper](https://pubmed.ncbi.nlm.nih.gov/30259801/) on wearables and the medical revolution
 * [Paper](https://www.nature.com/articles/s41746-020-0259-x) on quantifying the use of connected digital products in clinical research
+* [The Playbook: Digital Clinical Measures](https://playbook.dimesociety.org/)
 
 
 ## Choosing a Wearable Sensor
