@@ -11,9 +11,14 @@ The DBDP website is located at: [dbdp.org](dbdp.org)
 
 The DBDP consists of the general pipeline which includes the Preprocessing Modules and the Exploratory Data Analysis Modules. 
 
-* **DigitalBiomarkers-Preprocessing**: Pre-process your raw wearable sensor data using one of the pre-processing steps. If we do not have your device (yet!), please create an issue and we can help you figure out the best way to get started with pre-processing your data.
+* **Pre-processing**: Pre-process your raw wearable sensor data using one of the pre-processing steps. If we do not have your device (yet!), please create an issue and we can help you figure out the best way to get started with pre-processing your data.
 
-* **DigitalBiomarkers-ExploratoryDataAnalysis**: Exploratory Data Analysis is a critical step towards learning more about your data, discovering missingness in your data, and discovering potential relationships in your data.
+* **Exploratory-Data-Analysis**: Exploratory Data Analysis is a critical step towards learning more about your data, discovering missingness in your data, and discovering potential relationships in your data.
+
+* **Feature Engineering**: The DBDP hosts multiple feature engineering projects, including cgmquantify, wearablevar, Heart-Rate-Variability, and Resting-Heart-Rate with more coming soon!
+
+* **ML-Methods**: Machine Learning Methodologies to help you with your own digital biomarker discovery.
+
 
 ## 2. Using DBDP Digital Biomarker Modules
 
