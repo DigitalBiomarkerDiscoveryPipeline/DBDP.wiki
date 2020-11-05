@@ -2,6 +2,9 @@ The DBDP website is located at: [dbdp.org](dbdp.org)
 
 
 # USER GUIDE
+
+Just getting started? Hop on over to our [Digital Biomarker Resources Guide](https://github.com/DigitalBiomarkerDiscoveryPipeline/DBDP/wiki/Digital-Biomarker-Discovery-Resources) First!
+
 1. Using the DBDP General Pipeline
 2. Using DBDP Digital Biomarker Modules
 3. Requesting new features, digital biomarkers, and devices
